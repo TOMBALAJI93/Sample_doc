@@ -30,6 +30,6 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           context: ./sample-app
-          file: ./Dockerfile
+          file: ./sample-app/Dockerfile
           push: true
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/sample_repo:latest
